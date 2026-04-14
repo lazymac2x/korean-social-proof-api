@@ -1,0 +1,6 @@
+name: korean-social-proof-api
+description: "네이버 블로그·카카오·당근마켓 등 한국 플랫폼의 브랜드/상품 언급량·감성·신뢰도 점수를 실시간 집계"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
